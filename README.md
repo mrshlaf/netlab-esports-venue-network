@@ -1,4 +1,11 @@
-# Laporan Praktikum Jaringan Komputer 2025
+# Mamak Punya Liga venue network
+
+A Cisco Packet Tracer simulation of an esports arena, streaming studio, and practice area. The three-tier design maps the venue's network to 16 VLSM zones.
+
+![Logical topology for the esports venue](assets/images/Logical_Topology.png)
+
+[Packet Tracer file](topology/Topologi_Jaringan_Kelompok_30.pkt) ? [Report with ping, web, and wireless checks](docs/Laporan_Proyek_Kelompok_30.pdf) ? [Case study](https://www.marshaal.cv/works/mamak-punya-liga)
+
 ## Studi Kasus: Mamak Punya Liga (MPL) — Soal Tipe 3 (Kelompok 30)
 
 Repository ini berisi rancangan dan dokumentasi lengkap infrastruktur jaringan berskala besar untuk venue turnamen E-Sports "Mamak Punya Liga (MPL)". Jaringan dirancang untuk membagi beban kerja secara dinamis dan aman ke dalam 3 zona utama: Main Stage Arena, Streaming Studio, dan Bootcamp Area.
